@@ -2,5 +2,7 @@
 
 Austin, Texas, March 22-23, 2012
 
-* Workshops
-* Tentative Speaker List
+* [Welcome Information](https://docs.google.com/document/d/19r1A9ztKbVfPU68PSUmnhWjXRZuZTKw0TY31pXjgssY/edit) - Basic information for attendees
+* [Participants Intro](https://docs.google.com/document/d/1AE3a_8o9t0B1X1WYIa3HSJYhOx7Fi7ZaeWSYOjut1-8/edit) - Add your name if you will be joining us at that Bazaar
+* [Tentative Speaker List](https://docs.google.com/document/d/1LtVNgHgSV0BidzYsVFRtctDB9dEN03w8SkeLC2DFous/edit)
+* [Workshops](https://github.com/watir/watir-bazaar/wiki/Workshops-2012) 
