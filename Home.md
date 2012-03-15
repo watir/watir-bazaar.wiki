@@ -14,4 +14,5 @@ If you are making a presentation or have information to share with other partici
 
 ## Watir Day 2011
 
+* [Website](http://watir.com/watir-day/)
 * [Wiki](http://wiki.openqa.org/display/WTR/Watir+Day+2011)
