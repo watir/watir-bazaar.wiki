@@ -2,6 +2,7 @@
 ## Bazaar 2012
 Austin, Texas, March 22-23, 2012
 
+* [Main Website](http://watir.com/test-automation-bazaar/)
 * [Welcome Information](https://docs.google.com/document/d/19r1A9ztKbVfPU68PSUmnhWjXRZuZTKw0TY31pXjgssY/edit) - Basic information for attendees
 * [Participants Intro](https://docs.google.com/document/d/1AE3a_8o9t0B1X1WYIa3HSJYhOx7Fi7ZaeWSYOjut1-8/edit) - Add your name if you will be joining us at that Bazaar
 * [Conference Format and Schedule Overview](http://watir.com/2012/01/09/join-us-at-the-test-automation-bazaar/)
