@@ -8,3 +8,8 @@ Austin, Texas, March 22-23, 2012
 * [Workshops](https://github.com/watir/watir-bazaar/wiki/Workshops-2012) 
 
 If you are making a presentation or have information to share with other participants at the Workshop, please feel free to create a page on this wiki and add a link to it here.
+
+
+## Watir Day 2011
+
+* [Wiki](http://wiki.openqa.org/display/WTR/Watir+Day+2011)
