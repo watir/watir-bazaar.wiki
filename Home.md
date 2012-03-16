@@ -9,6 +9,7 @@ Austin, Texas, March 22-24, 2012
 * [Tentative Speaker List](https://docs.google.com/document/d/1LtVNgHgSV0BidzYsVFRtctDB9dEN03w8SkeLC2DFous/edit)
 * [Workshops](http://watir.com/test-automation-bazaar/charity-workshops/) 
 * [Tickets](http://watirbazaar.eventbrite.com/)
+* [Puppy Adoption Agency Sample Application](http://puppies.herokuapp.com/)
 
 If you are making a presentation or have information to share with other participants at the Workshop, please feel free to create a page on this wiki and add a link to it here.
 
