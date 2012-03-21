@@ -12,3 +12,4 @@ Talks:
 - ... or I will kick your ass - Zeljko Filipin
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
 - Tools of the trade - Zeljko Filipin
+- Improving Value of Automated Testing - Dave McNulla
