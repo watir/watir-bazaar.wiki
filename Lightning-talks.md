@@ -1,10 +1,11 @@
    Lightning talk rules: 
 
-* You get 5 minutes from when you say "go"
-* No interruptions, no questions during the lightning talk
-* Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
-* Go fast 
+     You get 5 minutes from when you say "go"
+     No interruptions, no questions during the lightning talk
+     Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
+     Go fast 
 
+# Talks: 
     Body of Knowledge - Marek Jay
     Downloads are Irrelevant - Bret Pettichord
     Only one thing in a commit or I will kick your ass - Zeljko Filipin
