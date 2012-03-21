@@ -36,3 +36,20 @@
   - free trial (does not expire) or $59
   - Windows, Mac, Linux
   - good
+- Git
+  - http://git-scm.com/
+  - version control
+  - free
+  - Windows, Mac, Linux
+  - can not live without it
+- GitX (L)
+  - http://gitx.laullon.com/
+  - Git GUI
+  - free
+  - Windows, Mac, Linux
+  - can not live without it
+- GitHub
+  - https://github.com/
+  - hosting for Git repositories
+  - free for hosting public repositories
+  - can not live without it
