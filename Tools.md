@@ -53,3 +53,34 @@
   - hosting for Git repositories
   - free for hosting public repositories
   - can not live without it
+- IRCCloud
+  - https://irccloud.com/
+  - web based IRC client
+  - free while in beta, I have 3 invites
+  - good
+- Dropbox
+  - https://www.dropbox.com/
+  - file sharing, even big files
+  - free for the first 2 GB
+  - Windows, Mac, Linux
+  - can not live without it
+- 7-Zip
+  - http://www.7-zip.org/
+  - file (de)compression
+  - Windows, Mac, Linux
+  - can not live without it
+- LastPass
+  - https://lastpass.com/
+  - password manager
+  - Windows, Mac, Linux, mobile
+  - can not live without it
+- Skype
+  - http://www.skype.com/intl/en-us/home
+  - IM, audio and video chat
+  - Windows, Mac, Linux, mobile
+  - can not live without it
+- VLC
+  - http://www.videolan.org/vlc/
+  - video player
+  - Windows, Mac, Linux, mobile
+  - can not live without it
