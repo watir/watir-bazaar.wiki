@@ -1,0 +1,38 @@
+- Chrome
+  - https://www.google.com/chrome
+  - browser
+  - free
+  - developer tools (built in), good
+  - Windows, Mac, Linux
+  - can not live without it
+- Firefox
+  - http://www.mozilla.org/en-US/firefox/new/
+  - browser
+  - free
+  - developer tools (built in), basic but always there
+  - Windows, Mac, Linux
+  - good
+- Firebug
+  - http://getfirebug.com/
+  - developer tools
+  - free
+  - Windows, Mac, Linux
+  - good
+- Divvy
+  - http://mizage.com/divvy/
+  - resize windows
+  - free trial (does not expire) or $14
+  - Windows, Mac
+  - can not live without it
+- RubyMine
+  - http://www.jetbrains.com/ruby/
+  - IDE
+  - free trial (30 days), free for open source developers, $69 personal licence, $149 commercial licence
+  - Windows, Mac, Linux
+  - good, excellent Cucumber support
+- Sublime Text 2
+  - http://www.sublimetext.com/2
+  - editor
+  - free trial (does not expire) or $59
+  - Windows, Mac, Linux
+  - good
