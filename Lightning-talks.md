@@ -3,7 +3,7 @@ Lightning talk rules:
 - You get 5 minutes from when you say "go". When the timer hits zero, the talk ends (to thunderous applause!), even if you're in the middle of a sentence.
 - No interruptions, no questions during the lightning talk.
 - Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
-- Go fast.
+- Go fast, turn left (as they say in bike racing).
 
 Talks:
 
