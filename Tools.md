@@ -84,3 +84,6 @@
   - video player
   - Windows, Mac, Linux, mobile
   - can not live without it
+- RSpec
+- Cucumber
+- Jenkins/Hudson
