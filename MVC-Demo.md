@@ -1,23 +1,23 @@
 The example project that was demonstrated is available on Convio's git-hub. You will need to clone the example project, as well as the watirmark framework and convio's dev version of watir (2.0.4.1).
 
-Install Instructions:
-#Ruby version
+#Install Instructions:
+##Ruby version
 -running on Ruby 1.9.3.
 
-#checkout the project
+##checkout the project
 -git clone git://github.com/convio/watirmark-example.git (this is a read only URL)
 
-#checkout the watirmark framework and build the gem
+##checkout the watirmark framework and build the gem
 -git clone  git://github.com/convio/watirmark.git (this is a read only URL)
 -rake install (this will build watirmark as a gem and put it in the pkg directory within the project)
 -gem install watirmark (must be in the directory with the gem)
 
-#checkout convios dev version of watir (version 2.0.4.1)
+##checkout convios dev version of watir (version 2.0.4.1)
 -git clone git://github.com/convio/watir.git (this is a read only URL)
 -rake gems (this will build all watir gems and put it in the gems directory within the project)
 -gem install watir  (must be in the directory with the gem)
 
-#create a salesforce demo
+##create a salesforce demo
 - navigate in a browser to salesforce.com and signup for a free trial
 - put your login credentials in the config.txt file in the example project. I have fake credentials in there to 
   demonstrate the format.
