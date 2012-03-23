@@ -1,3 +1,1 @@
-Alan Baird, Convio
-MVC Framework
-https://t.co/dRhXEUNM
+Alan Baird, Convio. [MVC Pattern](https://t.co/dRhXEUNM)
