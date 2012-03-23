@@ -18,3 +18,4 @@
 - A good test starts with a good test -Jim Matthews
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
 - Sikuli experience report -Rick Hower
+- How I won an iPad with 30 lines of browser-driving Ruby
