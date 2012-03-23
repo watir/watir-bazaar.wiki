@@ -14,5 +14,5 @@
 - Tools of the trade - Zeljko Filipin
 - Improving Value of Automated Testing - Dave McNulla
 - I used to believe in the tooth fairy - Alister Scott
-- Watir-Webdriver is slow (did you now that?) - Aleks Ikhelis (for day 1)
+- Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
