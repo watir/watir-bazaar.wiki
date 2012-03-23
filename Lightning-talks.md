@@ -8,7 +8,7 @@
 ### Talks
 
 - Body of Knowledge - Marek Jay
-- Downloads are Irrelevant - Bret Pettichord
+- Downloads are Irrelevant - Bret Pettichord (Saturday)
 - ... or I will kick your ass - Zeljko Filipin
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
 - Tools of the trade - Zeljko Filipin
