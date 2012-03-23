@@ -15,4 +15,5 @@
 - Improving Value of Automated Testing - Dave McNulla
 - I used to believe in the tooth fairy - Alister Scott
 - Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
+- A good test starts with a good test -Jim Matthews
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
