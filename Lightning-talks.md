@@ -15,6 +15,7 @@
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
 - watir-webdriver on mobile devices - Jari Bakken
 - Open source Page Object Factory Scott Sims
+- Software testing ice-cream cone (anti-pattern) - Alister Scott
 
 ### Presented on Friday
 
