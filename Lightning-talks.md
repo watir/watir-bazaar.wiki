@@ -20,7 +20,7 @@
 - Body of Knowledge - Marek Jay
 - I used to believe in the tooth fairy - Alister Scott
 - Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
-- Sikuli experience report -Rick Hower
+- [Sikuli](http://sikuli.org/) experience report -Rick Hower
 - How I won an iPad with 30 lines of browser-driving Ruby
 - Improving Value of Automated Testing - Dave McNulla
 - Tools of the trade - Zeljko Filipin
