@@ -10,13 +10,13 @@
 - Downloads are Irrelevant - Bret Pettichord (Saturday)
 - ... or I will kick your ass - Zeljko Filipin
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
-- A good test starts with a good test -Jim Matthews
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
 
 ### Presented on Friday
 
+- A good test starts with a good test -Jim Matthews
 - Body of Knowledge - Marek Jay
 - I used to believe in the tooth fairy - Alister Scott
 - Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
