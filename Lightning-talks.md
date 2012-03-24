@@ -14,6 +14,7 @@
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
 - watir-webdriver on mobile devices - Jari Bakken
+- Open source Page Object Factory Scott Sims
 
 ### Presented on Friday
 
