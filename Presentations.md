@@ -7,6 +7,8 @@
 * Eric Slater, Convio. _**MVC Demo**_ [(slides)](https://github.com/watir/watir-bazaar/wiki/MVC-Demo) [(webcast)](http://kondoot.com/videos/b08a7167c9e)
 
 ### Saturday
+* Jari Bakken, FINN.no AS. _**WebDriver Internals**_ [(webcast)](http://kondoot.com/videos/5f233d36004)
+* Bret Pettichord, Convio. _**What is Watir?**_ [(webcast)](http://kondoot.com/videos/3c688825d34)
 
 ## Open Space Slides / Notes
 ### Friday
