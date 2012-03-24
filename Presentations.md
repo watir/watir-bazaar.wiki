@@ -18,13 +18,12 @@
 * Rick Hower [Automation Management Webcast](http://kondoot.com/videos/9d5e8c14550)
 
 ### Saturday
-* Tom Lacy, Convio. [Building Successful Agile Teams and the Responsibility Process ](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/)
+* Tom Lacy, Convio. _**Building Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
 
 ## Lightning Talk Slides
 ### Friday [(webcast)](http://kondoot.com/videos/147d59fe636)
 * Alister Scott [I used to believe in the tooth fairy](https://docs.google.com/presentation/pub?id=1bARHyKmfJbH7oWVuHWMBQAcwx1WxvkNrKMUFJmvEifs&start=false&loop=false&delayms=3000)
 * Aleks Ikhelis, Expedia. [Watir-Webdriver is slow (did you know that?)](https://docs.google.com/presentation/d/1DnO8XUsF_tppTW_c15VAPe89R35z-ytAsIgWu69arho/present)
 
-### Saturday
-
+### Saturday [(webcast)](http://kondoot.com/videos/59e7002ccb5)
 * Jari Bakken [watir-webdriver on mobile devices](http://speakerdeck.com/u/jarib/p/watir-webdriver-on-mobile)
