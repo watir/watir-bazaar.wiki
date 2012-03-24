@@ -26,3 +26,5 @@
 * Aleks Ikhelis, Expedia. [Watir-Webdriver is slow (did you know that?)](https://docs.google.com/presentation/d/1DnO8XUsF_tppTW_c15VAPe89R35z-ytAsIgWu69arho/present)
 
 ### Saturday
+
+* Jari Bakken [watir-webdriver on mobile devices](http://speakerdeck.com/u/jarib/p/watir-webdriver-on-mobile)
