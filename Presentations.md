@@ -1,22 +1,23 @@
 ## Main Presentation Slides
 ### Friday
-* Alister Scott, ThoughtWorks. [Specification by Example: A love story](https://docs.google.com/presentation/pub?id=14XhdJ-8L7ZyT2thKxpg0eK9E-XByyMx2peMtRwFiYQs&start=false&loop=false&delayms=3000)
-* Hugh McGowan, Convio. [From Watir to Watir-Webdriver](http://t.co/VhGPMQ16)
-* Andrew Vida & Bramha Ghosh, Grange Insurance [Specification By Example, A Grange Insurance Story](http://speakerdeck.com/u/andrewvida/p/specification-by-example-a-grange-insurance-story)
-* Alan Baird, Convio. [MVC Pattern](https://t.co/dRhXEUNM)
-* Eric Slater, Convio. [MVC Demo](https://github.com/watir/watir-bazaar/wiki/MVC-Demo)
+* Alister Scott, ThoughtWorks. _**Specification by Example: A love story**_ [(slides)](https://docs.google.com/presentation/pub?id=14XhdJ-8L7ZyT2thKxpg0eK9E-XByyMx2peMtRwFiYQs&start=false&loop=false&delayms=3000) [(webcast)](http://kondoot.com/videos/224a1105b17)
+* Hugh McGowan, Convio. _**From Watir to Watir-Webdriver**_ [(slides)](http://t.co/VhGPMQ16) [(webcast)](http://kondoot.com/videos/ed6184a450f)
+* Andrew Vida & Bramha Ghosh, Grange Insurance. _**Specification By Example, A Grange Insurance Story**_ [(slides)](http://speakerdeck.com/u/andrewvida/p/specification-by-example-a-grange-insurance-story) [(webcast)](http://kondoot.com/videos/b14db732bb3)
+* Alan Baird, Convio. _**MVC Pattern**_ [(slides)](https://t.co/dRhXEUNM) [(webcast)](http://kondoot.com/videos/d25c78119f4)
+* Eric Slater, Convio. _**MVC Demo**_ [(slides)](https://github.com/watir/watir-bazaar/wiki/MVC-Demo) [(webcast)](http://kondoot.com/videos/b08a7167c9e)
 
 ### Saturday
 
 ## Open Space Slides / Notes
 ### Friday
 * [Grids Session Notes](https://github.com/watir/watir-bazaar/wiki/Open-Space-Notes-:--Grids)
+* Rick Hower [Webcast](http://kondoot.com/videos/9d5e8c14550)
 
 ### Saturday
 * Tom Lacy, Convio. [Building Successful Agile Teams and the Responsibility Process ](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/)
 
 ## Lightning Talk Slides
-### Friday
+### Friday [(webcast)](http://kondoot.com/videos/147d59fe636)
 * Alister Scott [I used to believe in the tooth fairy](https://docs.google.com/presentation/pub?id=1bARHyKmfJbH7oWVuHWMBQAcwx1WxvkNrKMUFJmvEifs&start=false&loop=false&delayms=3000)
 * Aleks Ikhelis, Expedia. [Watir-Webdriver is slow (did you know that?)](https://docs.google.com/presentation/d/1DnO8XUsF_tppTW_c15VAPe89R35z-ytAsIgWu69arho/present)
 
