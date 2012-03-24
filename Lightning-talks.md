@@ -13,6 +13,7 @@
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
+- watir-webdriver on mobile devices - Jari Bakken
 
 ### Presented on Friday
 
