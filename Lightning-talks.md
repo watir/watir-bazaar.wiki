@@ -15,7 +15,7 @@
 - watir-webdriver on mobile devices - Jari Bakken
 - Software testing ice-cream cone (anti-pattern) - Alister Scott
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
-- Story sizing - Cheezy
+- Story sizing/Earned business value - Cheezy
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
 
 
