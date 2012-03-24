@@ -13,9 +13,10 @@
 - Anosygnosia -Rick Hower
 - Open source Page Object Factory Scott Sims
 - watir-webdriver on mobile devices - Jari Bakken
+- Software testing ice-cream cone (anti-pattern) - Alister Scott
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
-- Software testing ice-cream cone (anti-pattern) - Alister Scott
+
 
 
 ### Presented on Friday
