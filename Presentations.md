@@ -15,7 +15,7 @@
 ## Open Space Slides / Notes
 ### Friday
 * [Grids Session Notes](https://github.com/watir/watir-bazaar/wiki/Open-Space-Notes-:--Grids)
-* Rick Hower [Webcast](http://kondoot.com/videos/9d5e8c14550)
+* Rick Hower [Automation Management Webcast](http://kondoot.com/videos/9d5e8c14550)
 
 ### Saturday
 * Tom Lacy, Convio. [Building Successful Agile Teams and the Responsibility Process ](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/)
