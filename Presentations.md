@@ -8,7 +8,7 @@
 
 ### Saturday
 * Jari Bakken, FINN.no AS. _**WebDriver Internals**_ [(webcast)](http://kondoot.com/videos/5f233d36004)
-* Bret Pettichord, Convio. _**What is Watir?**_ [(webcast)](http://kondoot.com/videos/3c688825d34)
+* Bret Pettichord, Convio. _**What is Watir?**_ [(slides)](https://docs.google.com/presentation/d/1GjF6Kw9tJzbpqu1LiM3NWpbQHIf4fZuYnoOn9jPAc0s/edit)[(webcast)](http://kondoot.com/videos/3c688825d34)
 
 ## Open Space Slides / Notes
 ### Friday
