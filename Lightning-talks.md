@@ -7,15 +7,17 @@
 
 ### Interest
 
-- Downloads are Irrelevant - Bret Pettichord (Saturday)
-- ... or I will kick your ass - Zeljko Filipin
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
-- Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
+- ... or I will kick your ass - Zeljko Filipin
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
+- Anosygnosia -Rick Hower
+- Open source Page Object Factory Scott Sims
+- Downloads are Irrelevant - Bret Pettichord (Saturday)
+- Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
 - watir-webdriver on mobile devices - Jari Bakken
-- Open source Page Object Factory Scott Sims
 - Software testing ice-cream cone (anti-pattern) - Alister Scott
+
 
 ### Presented on Friday
 
