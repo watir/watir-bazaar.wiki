@@ -20,3 +20,4 @@
 - Sikuli experience report -Rick Hower
 - How I won an iPad with 30 lines of browser-driving Ruby
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
+- Basics of configuring your tests via a YAML file - Chuck van der Linden
