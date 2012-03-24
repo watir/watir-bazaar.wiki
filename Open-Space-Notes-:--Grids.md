@@ -7,7 +7,7 @@ Please add/correct as necessary.  -/\/\ark
 * Using [Eucalyptus](http://www.eucalyptus.com/) to spin up VMs
 * [Jenkins](http://jenkins-ci.org/) to drive - each feature set is a separate Jenkin's job
 * Running nightly
-* Aaron will be giving presentation on Saturday
+* Aaron Percy is planning to give presentation on Saturday
 
 ###Grange
 - Executes cucumber's dry-run functionality to populate a database table
