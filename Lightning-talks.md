@@ -5,19 +5,24 @@
 - Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
 - Go fast, turn left (as they say in bike racing).
 
-### Talks
+### Interest
 
-- Body of Knowledge - Marek Jay
 - Downloads are Irrelevant - Bret Pettichord (Saturday)
 - ... or I will kick your ass - Zeljko Filipin
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
-- Tools of the trade - Zeljko Filipin
-- Improving Value of Automated Testing - Dave McNulla
-- I used to believe in the tooth fairy - Alister Scott
-- Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
 - A good test starts with a good test -Jim Matthews
 - Page Objects: modeling multiple versions of the same page - Aleks Ikhelis (for day 2)
-- Sikuli experience report -Rick Hower
-- How I won an iPad with 30 lines of browser-driving Ruby
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
 - Basics of configuring your tests via a YAML file - Chuck van der Linden
+
+### Presented on Friday
+
+- Body of Knowledge - Marek Jay
+- I used to believe in the tooth fairy - Alister Scott
+- Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
+- Sikuli experience report -Rick Hower
+- How I won an iPad with 30 lines of browser-driving Ruby
+- Improving Value of Automated Testing - Dave McNulla
+- Tools of the trade - Zeljko Filipin
+
+### Presented on Saturday
