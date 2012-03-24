@@ -10,3 +10,4 @@
 
 ## Lightning Talk Slides
 * Alister Scott [I used to believe in the tooth fairy](https://docs.google.com/presentation/pub?id=1bARHyKmfJbH7oWVuHWMBQAcwx1WxvkNrKMUFJmvEifs&start=false&loop=false&delayms=3000)
+* Aleks Ikhelis [Watir-Webdriver is slow (did you know that?)](https://docs.google.com/presentation/d/1DnO8XUsF_tppTW_c15VAPe89R35z-ytAsIgWu69arho/present)
