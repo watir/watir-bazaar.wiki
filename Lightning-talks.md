@@ -22,7 +22,12 @@
 
 ### Presented on Friday
 
-- A good test starts with a good test -Jim Matthews
+- A good test starts with a good test - Jim Matthews
+  - Don't let technology overwhelm you, remember a good automated test starts with a good test
+  - Add tests that you think are important, go beyond written requirements
+  - Put tests under version control
+  - Run tests against production systems (daily) for things that might break but not noticed right away
+  - Not all tests should be automated, some tests are just too hard to automate they should be run manually
 - Body of Knowledge - Marek Jay
 - I used to believe in the tooth fairy - Alister Scott
 - Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
