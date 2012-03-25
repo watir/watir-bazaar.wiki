@@ -27,4 +27,4 @@
 
 ### Saturday [(webcast)](http://kondoot.com/videos/59e7002ccb5)
 * Jari Bakken [watir-webdriver on mobile devices](http://speakerdeck.com/u/jarib/p/watir-webdriver-on-mobile)
-* Aleks Ikhelis, Expedia. [Page Objects: modeling multiple versions of the same page](https://docs.google.com/document/d/1UuRRFtkl5erkK-TuKK8m95XNmJNypbMWz8CdvY8RDiE)
+* Aleks Ikhelis, Expedia. [Page Objects: modeling multiple versions of the same page](https://docs.google.com/document/d/1UuRRFtkl5erkK-TuKK8m95XNmJNypbMWz8CdvY8RDiE/edit)
