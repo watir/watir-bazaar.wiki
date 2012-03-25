@@ -10,7 +10,7 @@
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
 - ... or I will kick your ass - Zeljko Filipin
 - Pretty is as Pretty Does - Tiffany Fodor (for day 2)
-- Anosygnosia -Rick Hower
+- [Anosognosia](http://en.wikipedia.org/wiki/Anosognosia) - When You Don't Know What You Don't Know - and What To Do About It - Rick Hower
 - Open source Page Object Factory Scott Sims
 - watir-webdriver on mobile devices - Jari Bakken
 - Software testing ice-cream cone (anti-pattern) - Alister Scott
