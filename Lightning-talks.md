@@ -5,7 +5,7 @@
 - Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
 - Go fast, turn left (as they say in bike racing).
 
-### Interest
+### Presented on Saturday
 
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
 - ... or I will kick your ass - Zeljko Filipin
@@ -31,4 +31,4 @@
 - Improving Value of Automated Testing - Dave McNulla
 - Tools of the trade - Zeljko Filipin
 
-### Presented on Saturday
+
