@@ -30,6 +30,7 @@
   - free trial (30 days), free for open source developers, $69 personal licence, $149 commercial licence
   - Windows, Mac, Linux
   - good, excellent Cucumber support
+  - +1 Recommended by another user
 - Sublime Text 2
   - http://www.sublimetext.com/2
   - editor
@@ -84,6 +85,19 @@
   - video player
   - Windows, Mac, Linux, mobile
   - can not live without it
+- FitNesse
+  - http://fitnesse.org/
+  - Test management, Jenkins builds
+- Fiddler 2
+  - http://www.fiddler2.com/fiddler2/
+  - HTTP debugger
+  - +1 Recommended by another user
+- Wireshark
+  - http://www.wireshark.org/
+  - Wireshark is a network protocol analyzer for Unix and Windows
+- rubyonwindows
+  - http://rubyonwindows.blogspot.com/
+  - Website with tons of GREAT information on using Ruby on Windows PCs
 - RSpec
 - Cucumber
 - Jenkins/Hudson
