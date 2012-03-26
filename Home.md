@@ -17,6 +17,7 @@ If you are making a presentation or have information to share with other partici
 
 * [Presentations](https://github.com/watir/watir-bazaar/wiki/Presentations)
 * [Photos](https://github.com/watir/watir-bazaar/wiki/Photos)
+* [Recorded Webcasts](http://www.kondoot.com/watir)
 
 ## Watir Day 2011
 
