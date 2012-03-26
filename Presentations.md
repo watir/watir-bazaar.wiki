@@ -15,7 +15,7 @@
 ## Open Space Slides / Notes
 ### Friday
 * [Grids Session Notes](https://github.com/watir/watir-bazaar/wiki/Open-Space-Notes-:--Grids)
-* Test Automation Management: Managing Yourself, Managing Others - Rick Hower   [(Slides)](http://www.softwareqatest.com/autom_mgmt_rickhower_march_2012.pdf)   [(Automation Management Webcast)](http://kondoot.com/videos/9d5e8c14550)  
+* Test Automation Management: Managing Yourself, Managing Others - Rick Hower   [(Slides)](http://www.softwareqatest.com/autom_mgmt_rickhower_march_2012.pdf) or [(Automation Management Webcast)](http://kondoot.com/videos/9d5e8c14550)  
 
 ### Saturday
 * Tom Lacy, Convio. _**Building Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
