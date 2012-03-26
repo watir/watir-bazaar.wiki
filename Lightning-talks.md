@@ -31,7 +31,7 @@
 - Body of Knowledge - Marek Jay
 - I used to believe in the tooth fairy - Alister Scott
 - Watir-Webdriver is slow (did you know that?) - Aleks Ikhelis (for day 1)
-- [Sikuli](http://sikuli.org/) experience report -Rick Hower
+- [Sikuli - open source visual technology to automate/test GUI's by utilizing image processing](http://sikuli.org/) experience report -Rick Hower  [(Other Sikuli resources/info)](http://www.novataig.net/mtg_summary_2011_6_Sikuli.html)
 - How I won an iPad with 30 lines of browser-driving Ruby
 - Improving Value of Automated Testing - Dave McNulla
 - Tools of the trade - Zeljko Filipin
