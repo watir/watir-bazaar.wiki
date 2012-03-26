@@ -16,6 +16,7 @@ Austin, Texas, March 22-24, 2012
 If you are making a presentation or have information to share with other participants at the Workshop, please feel free to create a page on this wiki and add a link to it here.
 
 * [Presentations](https://github.com/watir/watir-bazaar/wiki/Presentations)
+* [Photos](https://github.com/watir/watir-bazaar/wiki/Photos)
 
 ## Watir Day 2011
 
