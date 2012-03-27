@@ -18,7 +18,7 @@
 * Test Automation Management: Managing Yourself, Managing Others - Rick Hower   [(slides as pdf file)](http://www.softwareqatest.com/autom_mgmt_rickhower_march_2012.pdf) or [(Automation Management Webcast)](http://kondoot.com/videos/9d5e8c14550)  
 
 ### Saturday
-* Tom Lacy, Convio. _**Building Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/building-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
+* Tom Lacy, Convio. _**Building Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/growing-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
 
 ## Lightning Talk Slides
 ### Friday [(webcast)](http://kondoot.com/videos/147d59fe636)
