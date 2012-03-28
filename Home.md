@@ -1,5 +1,5 @@
 # Test Automation Bazaar
-## Bazaar 2012
+## Watir Bazaar Austin 2012
 Austin, Texas, March 22-24, 2012
 
 * [Presentations](https://github.com/watir/watir-bazaar/wiki/Presentations)
