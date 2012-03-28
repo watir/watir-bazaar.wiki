@@ -16,7 +16,11 @@ Austin, Texas, March 22-24, 2012
 * [Photos](https://github.com/watir/watir-bazaar/wiki/Photos)
 * [Recorded Webcasts](http://www.kondoot.com/watir)
 
-## Watir Day 2011
+## Watir Day Zagreb June 2011
+
+* [Website](http://viaqa.mobi/category/watir-day/)
+
+## Watir Day San Francisco March 2011
 
 * [Website](http://watir.com/watir-day/)
 * [Wiki](http://wiki.openqa.org/display/WTR/Watir+Day+2011)
