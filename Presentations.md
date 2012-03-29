@@ -1,3 +1,7 @@
+If you find this material useful and it helps you to grow in what you do, **Please donate to the Watir project**  
+
+[Via Flattr ![Flattr this](http://api.flattr.com/button/flattr-badge-large.png)](http://flattr.com/thing/141470/Watir) or [Via Pledgie ![Click here to lend your support to: watir and make a donation at www.pledgie.com !](http://www.pledgie.com/campaigns/2982.png?skin_name=chrome)](http://www.pledgie.com/campaigns/2982)
+
 ## Main Presentation Slides
 ### Friday
 * Alister Scott, ThoughtWorks. _**Specification by Example: A love story**_ [(slides)](https://docs.google.com/presentation/pub?id=14XhdJ-8L7ZyT2thKxpg0eK9E-XByyMx2peMtRwFiYQs&start=false&loop=false&delayms=3000) [(webcast)](http://kondoot.com/videos/224a1105b17)
