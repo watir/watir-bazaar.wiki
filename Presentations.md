@@ -2,7 +2,7 @@ If you find this material useful and it helps you to grow in what you do, **Plea
 
 [Via Flattr ![Flattr this](http://api.flattr.com/button/flattr-badge-large.png)](http://flattr.com/thing/141470/Watir) or [Via Pledgie ![Click here to lend your support to: watir and make a donation at www.pledgie.com !](http://www.pledgie.com/campaigns/2982.png?skin_name=chrome)](http://www.pledgie.com/campaigns/2982)
 
-## Main Presentation Slides
+## Main Presentation Slides & Webcasts
 ### Friday
 * Alister Scott, ThoughtWorks. _**Specification by Example: A love story**_ [(slides)](https://docs.google.com/presentation/pub?id=14XhdJ-8L7ZyT2thKxpg0eK9E-XByyMx2peMtRwFiYQs&start=false&loop=false&delayms=3000) [(webcast)](http://kondoot.com/videos/224a1105b17)
 * Hugh McGowan, Convio. _**From Watir to Watir-Webdriver**_ [(slides)](http://t.co/VhGPMQ16) [(webcast)](http://kondoot.com/videos/ed6184a450f)
@@ -16,7 +16,7 @@ If you find this material useful and it helps you to grow in what you do, **Plea
 * Chuck van der Linden, Adready. _**REST API Testing**_ [(webcast)](http://kondoot.com/videos/72ab128e579)
 * Aliaksandr Ikhelis, Expedia. _**Expedia + Watir = Love (or how we test and ship at Expedia)**_  [(slides)](https://docs.google.com/presentation/d/1IhoNF-jjvyrsyMX2PwtjNyFIDazTmehZ9PM5CqJl9nc/present) [(webcast)](http://kondoot.com/videos/c2bff7f07b0)
 
-## Open Space Slides / Notes
+## Open Space Slides / Notes / Webcasts
 ### Friday
 * [Grids Session Notes](https://github.com/watir/watir-bazaar/wiki/Open-Space-Notes-:--Grids)
 * Test Automation Management: Managing Yourself, Managing Others - Rick Hower   [(slides as pdf file)](http://www.softwareqatest.com/autom_mgmt_rickhower_march_2012.pdf) or [(Automation Management Webcast)](http://kondoot.com/videos/9d5e8c14550)  
@@ -24,7 +24,7 @@ If you find this material useful and it helps you to grow in what you do, **Plea
 ### Saturday
 * Tom Lacy, Convio. _**Growing Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/growing-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
 
-## Lightning Talk Slides
+## Lightning Talk Slides & Webcasts
 ### Friday [(webcast)](http://kondoot.com/videos/147d59fe636)
 * Alister Scott [I used to believe in the tooth fairy](https://docs.google.com/presentation/pub?id=1bARHyKmfJbH7oWVuHWMBQAcwx1WxvkNrKMUFJmvEifs&start=false&loop=false&delayms=3000)
 * Aleks Ikhelis, Expedia. [Watir-Webdriver is slow (did you know that?)](https://docs.google.com/presentation/d/1DnO8XUsF_tppTW_c15VAPe89R35z-ytAsIgWu69arho/present)
