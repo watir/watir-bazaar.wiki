@@ -16,11 +16,18 @@ Austin, Texas, March 22-24, 2012
 * [Photos](https://github.com/watir/watir-bazaar/wiki/Photos)
 * [Recorded Webcasts](http://www.kondoot.com/watir)
 
-## Watir Day Zagreb June 2011
+## Watir Day Zagreb 2011
+June 15, Tesla-Ericson
 
 * [Website](http://viaqa.mobi/category/watir-day/)
 
-## Watir Day San Francisco March 2011
+## Watir Day San Francisco 2011
+March 12, Selenium Conference
 
 * [Website](http://watir.com/watir-day/)
 * [Wiki](http://wiki.openqa.org/display/WTR/Watir+Day+2011)
+
+## Austin Workshop on Test Automation 2009
+January 2009
+
+* [Website & Wiki](http://awta.wikispaces.com/AWTA+2009)
