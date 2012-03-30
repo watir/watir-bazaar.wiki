@@ -17,7 +17,8 @@ You can watch a recording (raw and un-edited) of the [workshop on Kondoot](http:
   * [Notes from the Workshop](https://github.com/watir/watir-bazaar/wiki/Tutorial-Notes)
   * [Puppy Adoption Agency Sample Application](http://puppies.herokuapp.com/)
 
-### Charities  (over $800 and counting raised so far)
+### Charities 
+(over $800 and counting raised so far)
 
 * [Austin Free-Net](http://www.austinfree.net/)
 * [Lance Armstrong Foundation](http://www.livestrong.org/)
