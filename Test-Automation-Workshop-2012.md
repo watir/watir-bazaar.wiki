@@ -14,7 +14,10 @@ We offered the afternoon workshop on March 22 (2012) – the day before the Test
 
 You can watch a recording (raw and un-edited) of the [workshop on Kondoot](http://kondoot.com/videos/431148165d4).  We would ask that you make a donation to one of the charities below (or to the watir project) if you watch the presentation via the webcast.  Then drop us a comment on the workshop's [blog page](http://watir.com/test-automation-bazaar/charity-workshops/) to let us know who you donated to (we'll keep a tally of funds raised) and what you thought of the workshop.
 
-### Charities  
+  * [Notes from the Workshop](https://github.com/watir/watir-bazaar/wiki/Tutorial-Notes)
+  * [Puppy Adoption Agency Sample Application](http://puppies.herokuapp.com/)
+
+### Charities  (over $800 and counting raised so far)
 
 * [Austin Free-Net](http://www.austinfree.net/)
 * [Lance Armstrong Foundation](http://www.livestrong.org/)
