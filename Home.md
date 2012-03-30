@@ -4,9 +4,10 @@ Austin, Texas, March 22-24, 2012
 
 * [Presentations](https://github.com/watir/watir-bazaar/wiki/Presentations) - with links to slides and webcasts from the conference.
   * [Lightning talks](https://github.com/watir/watir-bazaar/wiki/Lightning-talks)
-* [Workshops](http://watir.com/test-automation-bazaar/charity-workshops/) 
+* [Workshop](https://github.com/watir/watir-bazaar/wiki/Test-Automation-Workshop-2012) - details, charity list & webcast link
   * [Notes from the Workshop](https://github.com/watir/watir-bazaar/wiki/Tutorial-Notes)
   * [Puppy Adoption Agency Sample Application](http://puppies.herokuapp.com/)
+  * [Original signup page](http://watir.com/test-automation-bazaar/charity-workshops/) 
 * [Photos](https://github.com/watir/watir-bazaar/wiki/Photos)
 * [Participants directory](https://docs.google.com/document/d/1AE3a_8o9t0B1X1WYIa3HSJYhOx7Fi7ZaeWSYOjut1-8/edit) - Who attended and why.  (Add your name if you were at the Bazaar)
 
