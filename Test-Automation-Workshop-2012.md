@@ -1,7 +1,6 @@
+# Bazaar Workshop 2012
 
-# Test Automation Bazaar 2012 (Austin, Texas)
-
-### Bazaar Workshop - March 22, 2012 : 1:00 PM – 5:00 PM
+### Test Automation Bazaar Workshop - March 22, 2012 : 1:00 PM – 5:00 PM (Austin, Texas)
 
 ## Page Objects and Cucumber 
  
