@@ -23,6 +23,7 @@ If you find this material useful and it helps you to grow in what you do, **Plea
 
 ### Saturday
 * Tom Lacy, Convio. _**Growing Successful Agile Teams and the Responsibility Process**_ [(slides)](http://prezi.com/tyheysp3mseo/growing-successful-agile-teams-and-the-responsibility-process/) [(webcast)](http://kondoot.com/videos/e1e1b1fcbc6)
+* Dave McNulla, NTrepid Corp. _**Exploratory Testing with IRB**_ [(slides)] (https://docs.google.com/open?id=0B_UclPLKCuvaLUZodnRFUWdRZ21MNERwT3A1UmJTUQ)
 
 ## Lightning Talk Slides & Webcasts
 ### Friday [(webcast)](http://kondoot.com/videos/147d59fe636)
