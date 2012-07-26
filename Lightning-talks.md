@@ -5,7 +5,7 @@
 - Short Q&A allowed after the talk, but as a general rule, follow up after the LT session. 
 - Go fast, turn left (as they say in bike racing).
 
-### Presented on Saturday
+### Presented on Saturday [(Webcast)](http://kondoot.com/videos/59e7002ccb5)
 
 - I stepped right out of the machinery (a parable, with ukulele) - Chris McMahon
 - ... or I will kick your ass - Zeljko Filipin
@@ -20,7 +20,7 @@
 
 
 
-### Presented on Friday
+### Presented on Friday [(Webcast)](http://kondoot.com/videos/147d59fe636)
 
 - A good test starts with a good test - Jim Matthews
   - Don't let technology overwhelm you, remember a good automated test starts with a good test
@@ -35,5 +35,4 @@
 - How I won an iPad with 30 lines of browser-driving Ruby
 - Improving Value of Automated Testing - Dave McNulla
 - Tools of the trade - Zeljko Filipin
-
 
