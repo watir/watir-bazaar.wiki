@@ -14,7 +14,7 @@ If you find this material useful and it helps you to grow in what you do, **Plea
 * Jari Bakken, FINN.no AS. _**WebDriver Internals**_ [(slides)](http://speakerdeck.com/u/jarib/p/webdriver-internals-test-automation-bazaar) [(webcast)](http://kondoot.com/videos/5f233d36004)
 * Bret Pettichord, Convio. _**What is Watir?**_ [(slides)](https://docs.google.com/presentation/d/1GjF6Kw9tJzbpqu1LiM3NWpbQHIf4fZuYnoOn9jPAc0s/edit)[(webcast)](http://kondoot.com/videos/3c688825d34)
 * Chuck van der Linden, Adready. _**REST API Testing**_ [(webcast)](http://kondoot.com/videos/72ab128e579)
-* Aliaksandr Ikhelis, Expedia. _**Expedia + Watir = Love (or how we test and ship at Expedia)**_  [(slides)](https://docs.google.com/presentation/d/1IhoNF-jjvyrsyMX2PwtjNyFIDazTmehZ9PM5CqJl9nc/present) [(webcast)](http://kondoot.com/videos/c2bff7f07b0)
+* Aliaksandr (Alex) Ikhelis, Expedia. _**Expedia + Watir = Love (or how we test and ship at Expedia)**_  [(slides)](https://docs.google.com/presentation/d/1IhoNF-jjvyrsyMX2PwtjNyFIDazTmehZ9PM5CqJl9nc/present) [(webcast)](http://kondoot.com/videos/c2bff7f07b0)
 
 ## Open Space Slides / Notes / Webcasts
 ### Friday
